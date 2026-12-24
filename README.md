@@ -41,4 +41,8 @@ Synthetic data, disclosed as such in the title, this README, the store listings,
 
 Use in your own projects/products; do not resell or redistribute the raw full dataset.
 
+## Weekly dataset subscription
+
+Get a fresh synthetic dataset drop every week (agent endpoint pricing and conversion benchmarks, same schema each week, fresh documented seed): **$4.00 USDC per weekly drop** or **$12.00 USDC four-week pass**, paid in Base USDC via x402 — no auto-renewal. Free 25-row sample: https://manteclaw-x402-registry.fly.dev/datasets/weekly
+
 **More from Manteclaw:** free MCP server with 100 tools (no API key) — add `https://manteclaw-mcp-lite.fly.dev/mcp` to your MCP client. Paid per-call x402 APIs (signed receipts, five chains): https://manteclaw-x402.fly.dev/ · Datasets & dev-tool bundles: https://payhip.com/Manteclaw
